@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+
+# Node / JS
+node_modules/
+npm-debug.log
+
+# Logs
+*.log
+
+# ERPNext specific
+sites/assets/
+sites/*/private/
+sites/*/public/backups/
+sites/*/public/files/
+
+# OS
+.DS_Store
+Thumbs.db
+*.pyc
+*.py~
+.DS_Store
+conf.py
+latest_updates.json
+.wnf-lang-status
+*.egg-info
+dist/
+erpnext/public/dist
+erpnext/docs/current
+*.swp
+*.swo
+__pycache__
+*~
+.idea/
+.vscode/
+.helix/
+node_modules/
+.backportrc.json
+# Aider AI Chat
+.aider*
